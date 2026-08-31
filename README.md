@@ -1,5 +1,5 @@
 ## Hi there 👋
-### I am currently 5th grade in EPF Engineering School (Data & AI).
+### I am currently studying Machine Learning, AI, Web Programming, Data Engineering and others...
 
 <!--
 **martindmv/martindmv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,7 +16,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<div align="center"> 
-  <p>Visitor count</p>
-  <img src="https://profile-counter.glitch.me/martindmv/count.svg" alt="Visitor's Count" />
+<br>
+
+<div align="center">
+  <a href="https://linkedin.com/in/martindemerdjiev" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  </a>
 </div>
+
+<hr>
