@@ -1,27 +1,25 @@
-## Hi there 👋
-### I am currently studying Machine Learning, AI, Web Programming, Data Engineering and others...
+# Martin Demerdjiev
 
-<!--
-**martindmv/martindmv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+5th-year engineering student at EPF, looking for a **6-month end-of-studies internship in Data & AI**, starting **February 2027**, in the Paris area.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My coursework has covered machine learning and data analysis in Python, backend services and REST APIs, relational database design, and containerised deployment.
 
-<br>
+## Stack
 
-<div align="center">
-  <a href="https://linkedin.com/in/martindemerdjiev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<hr>
+## Languages
+
+French (fluent) · English (TOEIC 915) · Spanish (B2) · Bulgarian (fluent)
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/martindemerdjiev)
